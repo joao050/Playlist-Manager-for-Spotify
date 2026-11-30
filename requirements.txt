@@ -7,5 +7,5 @@ cachelib==0.17.2
 gunicorn==27.0.1
 spotipy==2.26.0
 cryptography==50.0.2
-redis==8.1.0
+redis==8.2.0
 pytest==9.2.0
